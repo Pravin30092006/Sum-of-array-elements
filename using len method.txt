@@ -1,0 +1,8 @@
+arr = [1, 2, 3, 4, 5]
+sum = 0
+result = []
+for i in range(len(arr)):
+    sum = sum + arr[i]
+    result.append(sum)
+print(" Array:", arr)
+print("Sum:", result)  
